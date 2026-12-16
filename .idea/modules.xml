@@ -3,7 +3,9 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/airtribe.iml" filepath="$PROJECT_DIR$/airtribe.iml" />
+      <module fileurl="file://$PROJECT_DIR$/deigning-task/deigning-task.iml" filepath="$PROJECT_DIR$/deigning-task/deigning-task.iml" />
       <module fileurl="file://$PROJECT_DIR$/demo-assignment/demo-assignment.iml" filepath="$PROJECT_DIR$/demo-assignment/demo-assignment.iml" />
+      <module fileurl="file://$PROJECT_DIR$/learn-track-assignment/learn-track-assignment.iml" filepath="$PROJECT_DIR$/learn-track-assignment/learn-track-assignment.iml" />
     </modules>
   </component>
 </project>
