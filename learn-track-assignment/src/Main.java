@@ -105,7 +105,7 @@ public class Main {
         else if(s.equalsIgnoreCase("D"))
             courses.setActive(id,false);
         else throw new InvalidInputException("Choose A or D.");
-        System.out.println("Course status updated.");
+        System.out.println("Course status updated...!.");
     }
 
     private void enrollmentStatus()throws InvalidInputException, EntityNotFoundException {
